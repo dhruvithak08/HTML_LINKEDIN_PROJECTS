@@ -1,0 +1,434 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #30272b;
+    background: #fffaf8;
+}
+
+/* Navigation Bar */
+header {
+    background: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #b95678;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #bd587c;
+}
+
+.icons {
+    display: flex;
+    gap: 15px;
+    font-size: 21px;
+    cursor: pointer;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 490px;
+    background: #f0d9df;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+}
+
+.hero-content {
+    max-width: 530px;
+}
+
+.hero-content h4 {
+    color: #b95678;
+    letter-spacing: 3px;
+    margin-bottom: 28px;
+}
+
+.hero-content h1 {
+    font-size: 62px;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #bd587c;
+    color: white;
+    padding: 14px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-top: 5px;
+}
+
+.btn:hover {
+    background: #963d60;
+}
+
+/* Common Section Styling */
+.categories,
+.products,
+.benefits {
+    padding: 65px 7%;
+    text-align: center;
+}
+
+.categories h2,
+.products h2,
+.benefits h2 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #888;
+    margin-bottom: 38px;
+}
+
+/* Categories */
+.category-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    max-width: 850px;
+    margin: auto;
+}
+
+.category-card {
+    background: white;
+    padding: 30px 15px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.category-card:hover {
+    border: 1px solid #bd587c;
+    transform: translateY(-5px);
+}
+
+.category-icon {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.category-card h3 {
+    margin-bottom: 10px;
+}
+
+.category-card p {
+    color: #888;
+}
+
+/* Products */
+.products {
+    background: #faeff1;
+}
+
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.product-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+}
+
+.product-image {
+    height: 180px;
+    background: #eee2e6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 65px;
+}
+
+.product-info {
+    padding: 20px;
+}
+
+.product-info h3 {
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.product-info p {
+    color: #888;
+    font-size: 14px;
+    line-height: 1.5;
+    min-height: 42px;
+}
+
+.price {
+    color: #b95678;
+    margin-top: 15px;
+}
+
+.price del {
+    color: #888;
+    font-size: 12px;
+    margin-left: 5px;
+}
+
+.product-info button {
+    width: 100%;
+    padding: 11px;
+    border: none;
+    background: #bd587c;
+    color: white;
+    border-radius: 5px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+.product-info button:hover {
+    background: #963d60;
+}
+
+/* Product Labels */
+.sale,
+.new {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    padding: 5px 10px;
+    color: white;
+    font-size: 11px;
+    border-radius: 4px;
+}
+
+.sale {
+    background: #c95360;
+}
+
+.new {
+    background: #65b66c;
+}
+
+/* Offers Section */
+.offers {
+    background: #302829;
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.offers p {
+    color: #d88ba7;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.offers h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.offers h3 {
+    margin-bottom: 25px;
+}
+
+/* Benefits Section */
+.benefit-container {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    margin-top: 55px;
+}
+
+.benefit-card {
+    max-width: 200px;
+}
+
+.benefit-card div {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.benefit-card h3 {
+    margin-bottom: 10px;
+}
+
+.benefit-card p {
+    color: #888;
+    line-height: 1.5;
+}
+
+/* Newsletter */
+.newsletter {
+    background: #f0d9df;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.newsletter h2 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.newsletter p {
+    margin-bottom: 25px;
+}
+
+.newsletter form {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+.newsletter input {
+    width: 290px;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.newsletter button {
+    background: #bd587c;
+    color: white;
+    padding: 13px 22px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Footer */
+footer {
+    background: #302829;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+footer h2 {
+    margin-bottom: 12px;
+}
+
+footer p {
+    color: #ddd;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+/* Tablet Responsive */
+@media (max-width: 900px) {
+
+    header {
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    .category-container,
+    .product-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .benefit-container {
+        gap: 30px;
+    }
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .hero {
+        min-height: 400px;
+        padding: 45px 25px;
+    }
+
+    .hero-content h1 {
+        font-size: 43px;
+    }
+
+    .category-container,
+    .product-container {
+        grid-template-columns: 1fr;
+        max-width: 350px;
+        margin: auto;
+    }
+
+    .benefit-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 35px;
+    }
+
+    .offers h2 {
+        font-size: 32px;
+    }
+
+    .newsletter form {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .newsletter input {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .newsletter button {
+        width: 100%;
+        max-width: 320px;
+    }
+}
